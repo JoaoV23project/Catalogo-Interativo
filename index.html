@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Virtual</title>
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="shortcut icon" href="src/image/icone.png" type="image/x-icon">
+</head>
+<body>
+    <h1>Catálogo Virtual</h1>
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Buscar produto...">
+        <button onclick="ordenarNome()" id="ordenarNome">Ordenar por Nome</button>
+        <button onclick="ordenarPreco()" id="ordenarPreco">Ordenar por Preço</button>
+    </div>
+    <div id="produtosContainer" class="produtos"></div>
+    <script src="src/js/script.js"></script>
+</body>
+</html>
